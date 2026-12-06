@@ -11,4 +11,4 @@ CarLoop 是一套四軌演奏與錄音工具。1oopsX3 在 RESONA BOX 上負責�
 - [玩法與操作說明](玩法與操作說明.md)
 - [MIDI 對照表](MIDI-MAP.zh-Hant.md)
 
-NEXFOOT 的 1oopsBoons 固件暫未開放下載。
+若有 NEXFOOT，可另外安裝 1oopsBoons，再用 BT MIDI 或 USB MIDI 連接。NEXFOOT 負責演奏及選音，RESONA BOX 負責發聲、錄音和播放。 [NEXFOOT｜下載與聯動說明](https://github.com/k2-k3n/1oopsboons#readme)
